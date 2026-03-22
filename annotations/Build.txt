@@ -1,0 +1,7 @@
+- Limpar e buildar:
+
+./mvnw clean package -DskipTests
+
+- Executar:
+
+java -jar ./target/quarkus-app/quarkus-run.jar
